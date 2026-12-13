@@ -1,0 +1,20 @@
+test_forced_pass (test_reversi.TestEdgeCases.test_forced_pass) ... ok
+test_illegal_move (test_reversi.TestEdgeCases.test_illegal_move) ... ok
+test_illegal_pass (test_reversi.TestEdgeCases.test_illegal_pass) ... ok
+test_terminal_with_empty_cells (test_reversi.TestEdgeCases.test_terminal_with_empty_cells) ... ok
+test_tie (test_reversi.TestEdgeCases.test_tie) ... ok
+test_winner (test_reversi.TestEdgeCases.test_winner) ... ok
+test_apply_move (test_reversi.TestReversi.test_apply_move) ... ok
+test_initial_moves (test_reversi.TestReversi.test_initial_moves) ... ok
+test_initial_not_terminal (test_reversi.TestReversi.test_initial_not_terminal) ... ok
+test_sequence_counts (test_reversi.TestReversi.test_sequence_counts) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.535s
+
+OK
+Depth 1: actual=4, expected=4
+Depth 2: actual=12, expected=12
+Depth 3: actual=56, expected=56
+Depth 4: actual=244, expected=244
+Depth 5: actual=1396, expected=1396
