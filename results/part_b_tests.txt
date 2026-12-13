@@ -1,0 +1,13 @@
+test_corners (tests.test_evaluation.TestEvaluation.test_corners) ... ok
+test_disk_difference (tests.test_evaluation.TestEvaluation.test_disk_difference) ... ok
+test_heuristic_bounds (tests.test_evaluation.TestEvaluation.test_heuristic_bounds) ... ok
+test_initial_state (tests.test_evaluation.TestEvaluation.test_initial_state) ... ok
+test_mobility (tests.test_evaluation.TestEvaluation.test_mobility) ... ok
+test_symmetry (tests.test_evaluation.TestEvaluation.test_symmetry) ... ok
+test_tie (tests.test_evaluation.TestEvaluation.test_tie) ... ok
+test_victory_and_loss (tests.test_evaluation.TestEvaluation.test_victory_and_loss) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.010s
+
+OK
