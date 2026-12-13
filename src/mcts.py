@@ -144,3 +144,11 @@ class MCTSAgent:
                     node.reward += 0.5
 
             node = node.parent
+
+
+class FastMCTSAgent(MCTSAgent):
+
+    def _simulate(self, state: State):
+        from src.bitboard import fast_rollout
+
+        return fast_rollout(state, self.rng)
